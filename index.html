@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Tienda Del Mate</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: Arial, sans-serif; background:#fff; color:#000; }
+
+    header {
+      background:#000;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+      font-size:1.8rem;
+      font-weight:bold;
+    }
+
+    .container {
+      max-width:1200px;
+      margin:30px auto;
+      padding:0 16px;
+    }
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .producto {
+      border:1px solid #ddd;
+      border-radius:10px;
+      padding:12px;
+      text-align:center;
+      transition: transform 0.2s;
+    }
+    .producto:hover {
+      transform: translateY(-5px);
+      box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .producto img {
+      width:100%;
+      height:200px;
+      object-fit:cover;
+      border-radius:8px;
+      margin-bottom:10px;
+    }
+
+    .producto h3 {
+      margin-bottom:6px;
+    }
+
+    .producto p.descripcion {
+      font-size:0.9rem;
+      color:#333;
+      margin-bottom:6px;
+    }
+
+    .producto .precio {
+      font-weight:bold;
+      margin-bottom:10px;
+    }
+
+    .producto .btn {
+      display:inline-block;
+      padding:8px 12px;
+      background:#25D366;
+      color:#fff;
+      text-decoration:none;
+      border-radius:8px;
+      transition: background 0.2s;
+    }
+    .producto .btn:hover {
+      background:#128C7E;
+    }
+
+    footer {
+      text-align:center;
+      margin:40px 0 20px;
+      font-size:0.9rem;
+      color:#555;
+    }
+  </style>
+</head>
+<body>
+
+<header>La Tienda Del Mate 🧉</header>
+
+<div class="container">
+  <h2>Stock disponible</h2>
+  <div class="grid">
+
+    <!-- Mate de calabaza descubierta con base de cuero -->
+    <div class="producto">
+      <img src="https://i.imgur.com/Ctihyp0.png" alt="Mate de calabaza descubierta con base de cuero">
+      <h3>Mate de calabaza descubierta con base de cuero</h3>
+      <p class="descripcion">Mate de calabaza pulida con base de cuero crudo con costura en tiento reforzada</p>
+      <div class="precio">$16.000</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20el%20Mate%20de%20calabaza%20descubierta%20con%20base%20de%20cuero" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <!-- Mate de calabaza con virola de acero -->
+    <div class="producto">
+      <img src="https://i.imgur.com/YYGJakA.png" alt="Mates de calabaza descubierta con virola de acero">
+      <h3>Mates de calabaza descubierta con virola de acero</h3>
+      <p class="descripcion">Mate de calabaza seleccionada con virola de aluminio lisa, base de cuero crudo con costura reforzada</p>
+      <div class="precio">$16.500</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20el%20Mate%20de%20calabaza%20con%20virola%20de%20acero" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <!-- Mate calabaza descubierta (coquitos) -->
+    <div class="producto">
+      <img src="https://i.imgur.com/bzqM6Vg.png" alt="Mates de calabaza descubierta (coquitos)">
+      <h3>Mates de calabaza descubierta (coquitos)</h3>
+      <p class="descripcion">Mate de calabaza seleccionada con base de cuero crudo con costura en tiento reforzada</p>
+      <div class="precio">$16.000</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20el%20Mate%20calabaza%20descubierta%20coquitos" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <!-- Mate algarrobo con virola de acero -->
+    <div class="producto">
+      <img src="https://i.imgur.com/8MjN7OD.png" alt="Mate algarrobo con virola de acero">
+      <h3>Mate algarrobo con virola de acero</h3>
+      <p class="descripcion">Mate de algarrobo con virola de acero</p>
+      <div class="precio">$17.500</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20el%20Mate%20algarrobo%20con%20virola" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <!-- Mate imperial algarrobo -->
+    <div class="producto">
+      <img src="https://i.imgur.com/WHm4vT3.png" alt="Mate imperial algarrobo">
+      <h3>Mate imperial algarrobo</h3>
+      <p class="descripcion">Mate de madera de algarrobo con virola de acero y fleje de alpaca</p>
+      <div class="precio">$30.000</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20el%20Mate%20imperial%20de%20algarrobo" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <!-- Mate camionero forrado -->
+    <div class="producto">
+      <img src="https://i.imgur.com/jt80wa0.png" alt="Mate camionero forrado">
+      <h3>Mate camionero forrado</h3>
+      <p class="descripcion">Camionero forrado en cuero vaqueta, costura uruguaya y virola de acero espejo. Color negro</p>
+      <div class="precio">$20.000</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20el%20Mate%20camionero%20forrado" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <!-- Mate imperial -->
+    <div class="producto">
+      <img src="https://i.imgur.com/AgwUBSw.png" alt="Mate imperial">
+      <h3>Mate imperial</h3>
+      <p class="descripcion">Forrada en cuero vaqueta, costura uruguaya y virola de alpaca. Colores negro y bordo (consultar stock)</p>
+      <div class="precio">$30.000</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20el%20Mate%20imperial" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <!-- Mate torpedo -->
+    <div class="producto">
+      <img src="https://i.imgur.com/keHnESJ.png" alt="Mate torpedo">
+      <h3>Mate torpedo</h3>
+      <p class="descripcion">Calabaza coco con cuero liso y virola de alpaca labrada. Colores negro y bordo (consultar stock)</p>
+      <div class="precio">$32.000</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20el%20Mate%20torpedo" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <!-- Bombilla acero inoxidable -->
+    <div class="producto">
+      <img src="https://i.imgur.com/7213vbu.png" alt="Bombilla acero inoxidable">
+      <h3>Bombilla acero inoxidable</h3>
+      <p class="descripcion">Acero inoxidable</p>
+      <div class="precio">$6.000</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20la%20Bombilla%20acero%20inoxidable" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <!-- Yerbero de cuero 1/2 -->
+    <div class="producto">
+      <img src="https://i.imgur.com/LdFdsxf.png" alt="Yerbero de cuero 1/2">
+      <h3>Yerbero de cuero 1/2</h3>
+      <p class="descripcion">Yerbero de cuero descarne de 1/4kg, con cierre. Colores: marrón, ladrillo y natural (consultar stock)</p>
+      <div class="precio">$13.000</div>
+      <a class="btn" href="https://wa.me/5491132895709?text=Hola!%20Quiero%20comprar%20el%20Yerbero%20de%20cuero" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+  </div>
+</div>
+
+<footer>© 2025 La Tienda Del Mate - Contacto por WhatsApp</footer>
+
+</body>
+</html>
